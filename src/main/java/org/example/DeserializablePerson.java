@@ -11,7 +11,7 @@ public class DeserializablePerson {
 
             PersonInfo personInfo = (PersonInfo) in.readObject();
 
-            System.out.println("Name" + personInfo.getName());
+            System.out.println("Name " + personInfo.getName());
             in.close();
             fileInputStream.close();
         } catch (Exception e) {
