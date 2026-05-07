@@ -17,11 +17,9 @@ public class ToJson {
         file.getParentFile().mkdirs();
         mapper.enable(SerializationFeature.INDENT_OUTPUT);
         mapper.writeValue(file, order);
-        System.out.println(file.getAbsolutePath());
-
 
         Order readOrder = mapper.readValue(file, Order.class);
-        System.out.println("\n?=== Десериализация ===");
+        System.out.println("\n=== Десериализация ===");
 
         Book readBook = readOrder.getBook();
         System.out.println("Book Name: " + readBook.getName());
