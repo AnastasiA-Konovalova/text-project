@@ -1,11 +1,14 @@
 .gradle
 build/
+generated-classes/
+generated-sources/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
 .kotlin
 
 ### IntelliJ IDEA ###
+.idea/
 .idea/modules.xml
 .idea/jarRepositories.xml
 .idea/compiler.xml
@@ -16,6 +19,8 @@ build/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+*.ser
+*.xml
 
 ### Eclipse ###
 .apt_generated

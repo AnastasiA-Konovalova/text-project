@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "title": "Book",
+  "type": "object",
+
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "bookPrice": {
+      "type": "number"
+    },
+    "description": {
+      "type": "string"
+    },
+    "publishDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "author": {
+      "$ref": "./author.json"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "series": {
+      "type": "string"
+    },
+    "isbn": {
+      "type": "string"
+    },
+    "pages": {
+      "type": "integer"
+    },
+    "printRun": {
+      "type": "integer"
+    },
+    "wight": {
+      "type": "number"
+    },
+    "coverType": {
+      "type": "string",
+      "enum": [
+        "SOFT",
+        "HARD"
+      ]
+    }
+  }
+}

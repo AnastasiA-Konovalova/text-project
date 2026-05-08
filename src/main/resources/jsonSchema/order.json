@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "title": "Order",
+  "type": "object",
+
+  "properties": {
+    "orderId": {
+      "type": "integer",
+      "description": "Идентификатор заказа"
+    },
+    "orderDate": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Дата заказа"
+    },
+    "totalAmount": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Общая сумма"
+    },
+    "cashier": {
+      "$ref": "./cashier.json"
+    },
+    "client": {
+      "$ref": "./client.json"
+    },
+    "items": {
+      "description": "Список заказаных книг",
+      "type": "array",
+      "items": {
+        "$ref": "order-item.json"
+      }
+    }
+  }
+}

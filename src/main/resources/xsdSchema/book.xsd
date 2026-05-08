@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:include schemaLocation="author.xsd"/>
+
+    <xs:simpleType name="CoverType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="SOFT"/>
+            <xs:enumeration value="HARD"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:complexType name="BookType">
+        <xs:sequence>
+            <xs:element name="title" type="xs:string"/>
+            <xs:element name="bookPrice" type="xs:decimal"/>
+            <xs:element name="description" type="xs:string"/>
+            <xs:element name="publishDate" type="xs:date"/>
+            <xs:element name="author" type="AuthorType"/>
+            <xs:element name="publisher" type="xs:string"/>
+            <xs:element name="series" type="xs:string" minOccurs="0"/>
+            <xs:element name="isbn" type="xs:string" minOccurs="0"/>
+            <xs:element name="pages" type="xs:integer"/>
+            <xs:element name="printRun" type="xs:integer" minOccurs="0"/>
+            <xs:element name="weight" type="xs:decimal" minOccurs="0"/>
+            <xs:element name="coverType" type="CoverType"/>
+        </xs:sequence>
+    </xs:complexType>
+</xs:schema>

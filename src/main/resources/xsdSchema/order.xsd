@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:include schemaLocation="client.xsd"/>
+    <xs:include schemaLocation="cashier.xsd"/>
+    <xs:include schemaLocation="items.xsd"/>
+
+    <xs:complexType name="OrderType">
+        <xs:sequence>
+            <xs:element name="orderId" type="xs:integer"/>
+            <xs:element name="orderDate" type="xs:dateTime"/>
+            <xs:element name="totalAmount" type="xs:decimal"/>
+            <xs:element name="cashier" type="CashierType"/>
+            <xs:element name="client" type="ClientType"/>
+            <xs:element name="items" type="ItemsType"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:element name="order" type="OrderType"/>
+</xs:schema>
