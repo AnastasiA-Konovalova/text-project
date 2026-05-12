@@ -19,8 +19,7 @@ generated-sources/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
-*.ser
-*.xml
+data/
 
 ### Eclipse ###
 .apt_generated

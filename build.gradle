@@ -4,13 +4,17 @@ plugins {
     id 'application'
 }
 
+application {
+    mainClass = 'org.example.Main'
+}
+
 configurations {
     xmlbeans
 }
 
-def xmlBeansSourcesDir = "$buildDir/generated-sources/xmlbeans"
-def xmlBeansClassesDir = "$buildDir/generated-classes/xmlbeans"
-def jsonSourcesDir = "$buildDir/generated-sources/jsonSchema2Pojo"
+def xmlBeansSourcesDir = "$layout.buildDirectory/generated-sources/xmlbeans"
+def xmlBeansClassesDir = "$layout.buildDirectory/generated-classes/xmlbeans"
+def jsonSourcesDir = "$layout.buildDirectory/generated-sources/jsonSchema2Pojo"
 
 group = 'org.example'
 version = '1.0-SNAPSHOT'
